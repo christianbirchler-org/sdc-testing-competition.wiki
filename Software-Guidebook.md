@@ -34,34 +34,60 @@ This platform targets mainly students, academics, researchers in the software te
 > Are any of the quality attributes unrealistic?
 
 > Performance
+
 > Scalability
+
 > Availability
+
 > Security
+
 > Extensibility
+
 > Flexibility
+
 > Auditing
+
 > Monitoring and management
+
 > Reliability
+
 > Failover/disaster recovery targets
+
 > Business continuity
+
 > Interoperability
+
 > Legal, compliance and regulatory requirements
+
 > Internationalization
+
 > Accessibility
+
 > Usability
 
 # Constraints
 > Time, budget, and resources
+
 > Approved technology lists and technology constraints
+
 > Target deployment platform
+
 > Existing systems and integration standards
+
 > Local standards
+
 > Public standards
+
 > Standard protocols
+
 > Standard message formats
+
 > Size of the software development team
+
 > Skill profile of the software development team
+
 > Nature of the software being built
+
 > Political constraints
 
 # Principles
