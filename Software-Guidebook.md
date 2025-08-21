@@ -3,17 +3,10 @@ The SDC Competition Platform provides an infrastructure to develop and assess te
 Furthermore, it collects and provides the tools built by the participants of several competition editions.
 
 # Functional Overview
-> Is it clear what the system actually does?
-
-> Is it clear which features, functions, use cases, user stories, etc are significant to the architecture and why?
-
-> Is it clear who the important users are and how the system caters for their needs?
-
-> Is it clear that the above has been used to shape and define the architecture?
-
-> Is it clear what the system does from a process perspective?
-
-> What are the major processes and flows of information through the system?
+The Competition Platform provides the following functionalities:
+- Interfaces for testing tools
+- Reference implementations of several testing approaches
+- Evaluation metrics and tools to assess testing approaches
 
 # Quality Attributes
 > Is there a clear understanding of the quality attributes that the architecture must satisfy?
