@@ -33,6 +33,9 @@ The Competition Platform provides the following functionalities:
 - KISS (Keep It Simple Stupid)
 
 # Software Architecture
+- The tools are gRPC services providing interfaces
+- The evaluators are gRPC clients, which use the interfaces of the services
+
 ```mermaid
 block-beta
   columns 3
