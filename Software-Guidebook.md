@@ -33,6 +33,17 @@ The Competition Platform provides the following functionalities:
 - KISS (Keep It Simple Stupid)
 
 # Software Architecture
+```mermaid
+block-beta
+  columns 3
+  d("Evaluator (Docker Container)"):1
+  blockArrowId5<["gRPC"]>(x)
+  g("ToolX (Docker Container)"):1
+  block:group3:3
+    docker("Docker with Nvidia Runtime")
+  end
+
+```
 # Code
 # Data
 # Infrastructure Architecture
