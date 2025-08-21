@@ -26,6 +26,12 @@ The Competition Platform provides the following functionalities:
 - Nature of the software being built
 
 # Principles
+- Use Docker
+- Language agnostic (gRPC)
+- Clearly define interfaces according to the competition
+- Every decision should consider the evaluation of the tools
+- KISS (Keep It Simple Stupid)
+
 # Software Architecture
 # Code
 # Data
