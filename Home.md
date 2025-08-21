@@ -1,2 +1,2 @@
 The wiki provides the following:
-- [Software Guidebook](Software-Guidebook.md) by the example of Simon Brown
+- [Software Guidebook](https://github.com/christianbirchler-org/sdc-testing-competition/wiki/Software-Guidebook) by the example of Simon Brown
