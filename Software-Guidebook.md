@@ -48,6 +48,12 @@ block-beta
 
 ```
 # Code
+## gRPC and Protocol Buffers
+### Services
+
+### Clients
+
+
 # Data
 # Infrastructure Architecture
 # Deployment
