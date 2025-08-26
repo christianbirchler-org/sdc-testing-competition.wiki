@@ -49,6 +49,13 @@ block-beta
 ```
 # Code
 ## gRPC and Protocol Buffers
+The platform uses the [gRPC](https://grpc.io/) communication framework.
+With this technology, the competition platform provides the participants technological flexibility.
+The participants can use for their implementation a wide range of supported programming languages.
+
+For each edition of the competition, we define a specific interface for gRPC with Protocol Buffers.
+The interface will be implemented by the competition participants, which are service in the gRPC context whereas the evaluation tool is the client. 
+
 ### Services
 
 ### Clients
